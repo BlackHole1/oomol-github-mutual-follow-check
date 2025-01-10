@@ -1,0 +1,12 @@
+version: 1.0.0
+scripts:
+  # Script executed when the container is first loaded
+  # eg: bootstrap: pip install pandas
+  bootstrap:
+name: github-mutual-follow-check
+description: Check the mutual followers on GitHub
+displayName: Github Mutual Follow Check
+releaseType: package
+releaseNotes: First release
+icon: ":fa6-solid:users:#B620E0:"
+repository: https://github.com/BlackHole1/oomol-github-mutual-follow-check

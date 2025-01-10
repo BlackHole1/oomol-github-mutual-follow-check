@@ -1,0 +1,22 @@
+{
+  "nodes": {
+    "github-mutual-follow-check#1": {
+      "contentWidth": 589.5844876723423,
+      "rfNode": {
+        "position": {
+          "x": 541,
+          "y": 125
+        }
+      }
+    },
+    "+javascript#1": {
+      "contentWidth": 450,
+      "rfNode": {
+        "position": {
+          "x": 1196.4152392133612,
+          "y": 554
+        }
+      }
+    }
+  }
+}
